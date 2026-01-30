@@ -13,7 +13,7 @@ require('./routes')(app)
 
 sequelize.sync({ force: false }).then(() => {
     app.listen(config.port, () => {
-        console.log('Server running on port ' + config.port)
+        console.log(`Config loaded. Server port: http://localhost:${config.port}`);
     })
 })
 
